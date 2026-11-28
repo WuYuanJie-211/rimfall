@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RIMFALL — the world ends at the edges</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud">
+  <div id="objective">
+    <div class="shardring" id="shardRing">
+      <span class="pip p0"></span>
+      <span class="pip p1"></span>
+      <span class="pip p2"></span>
+      <span class="pip p3"></span>
+      <span class="core"></span>
+    </div>
+    <div class="objtext">
+      <b>RESTORE THE PORTAL</b>
+      <span id="shardCount">0 / 4 SHARDS</span>
+    </div>
+  </div>
+
+  <div id="zone">ANCHOR ISLE</div>
+  <div id="hint">WASD · LMB Mine · RMB Build</div>
+  <div id="crosshair">
+    <span class="dot"></span>
+    <div id="mineArc"></div>
+  </div>
+  <div id="prompt"></div>
+  <div id="frostTag"></div>
+
+  <div id="bar"></div>
+  <canvas id="tool" width="220" height="220"></canvas>
+  <div id="hurt"></div>
+</div>
+
+<div id="title" class="screen">
+  <div class="title-inner">
+    <div class="kicker">A VOXEL SANDSCAPE IN FIVE FLOATING ISLES</div>
+    <h1>RIMFALL</h1>
+    <p class="sub">the world ends at the edges</p>
+    <p class="blurb">Every isle is shedding its rim into the void. Mine the edges before they fall,<br>
+      bridge across the nothing, take back four shards and wake the broken portal.</p>
+    <button id="playButton">CLICK TO PLAY</button>
+    <div class="keys">
+      <span><b>WASD</b> move</span><span><b>SPACE</b> jump</span><span><b>LMB</b> mine</span>
+      <span><b>RMB</b> build</span><span><b>1-4</b> belt</span><span><b>Q / E</b> turn</span>
+    </div>
+    <p class="tiny">The portal on Anchor Isle needs 4 shards. Tuffdust freezes an edge for 20 seconds.</p>
+  </div>
+</div>
+
+<div id="win" class="screen hidden">
+  <div class="title-inner">
+    <div class="kicker">THE ARCH COMES ALIVE</div>
+    <h1>PORTAL RESTORED</h1>
+    <p class="sub">Rimfall is yours again — for as long as the edges hold</p>
+    <div class="stats" id="winStats"></div>
+    <button id="againButton">PLAY AGAIN</button>
+  </div>
+</div>
+
+<div id="voidScreen" class="hidden">
+  <div class="void-text"><b>THE VOID TAKES YOU</b><span>shattering into light — shards kept</span></div>
+</div>
+
+<div id="loading">SHAPING THE ISLES…</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="src/blocks.js"></script>
+<script src="src/atlas.js"></script>
+<script src="src/world.js"></script>
+<script src="src/isles.js"></script>
+<script src="src/mesher.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/player.js"></script>
+<script src="src/crumble.js"></script>
+<script src="src/portal.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "rimfall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rimfall — a browser voxel sandbox whose floating isles crumble at their edges.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node --check game/src/blocks.js && node --check game/src/atlas.js && node --check game/src/world.js && node --check game/src/isles.js && node --check game/src/mesher.js && node --check game/src/particles.js && node --check game/src/audio.js && node --check game/src/player.js && node --check game/src/crumble.js && node --check game/src/portal.js && node --check game/src/hud.js && node --check game/src/shots.js && node --check game/src/main.js",
+    "handin": "node main.ts"
+  },
+  "devDependencies": {
+    "vite": "^7.1.3"
+  }
+}

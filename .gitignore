@@ -1,0 +1,11 @@
+# local build and hand-in artifacts
+node_modules/
+dist/
+out/
+
+# headless-browser profile used for play-testing (never part of the entry)
+.chrome-test/
+
+# scratch probes and check captures
+probe*.mjs
+screenshots/check-*.png
